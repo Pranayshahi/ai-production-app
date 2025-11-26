@@ -1,3 +1,6 @@
+This project includes a fully-featured AI Chatbot built on a production-ready architecture combining FastAPI, React, JWT authentication, and Docker Compose. The chatbot supports both OpenAI models and local LLMs via Ollama, making it flexible for offline, private, or cost-optimized deployments. It also includes RAG (Retrieval-Augmented Generation), allowing users to upload documents (PDF, DOCX, text) and chat with AI using their own knowledge base. Responses are streamed in real time, giving a smooth, ChatGPT-like conversation experience. The system is built with extensibility in mind—supporting user accounts, secure token-based access, vector search, and modular AI providers—making it a complete blueprint for modern AI-powered web applications.
+
+
 # AI Web App – Full Installation & Run Guide (Complete Production ZIP)
 
 This README provides exact, line-by-line commands to set up and run the entire application (FastAPI backend + React frontend) using Docker Compose. Follow the commands **one-by-one** in a terminal.
